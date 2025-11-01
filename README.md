@@ -65,10 +65,17 @@ Permite la gestión de platos, pedidos y clientes mediante una interfaz moderna 
 
 ### 🏠 Página principal
    ![Inicio del sistema](screenshots/inicio.png)
+
+---
+
 ### 📋 Carta de platos
    ![Carta_de_platos](screenshots/platos.png)
+
+---
 ### 🧾 Pedido realizado
    ![Lista de_Pedido](screenshots/pedido.png)
+
+---
 ### 👤 Iniciar sesión
    ![Login_de_Usuario](screenshots/login.png)
 
