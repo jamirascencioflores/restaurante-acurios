@@ -1,0 +1,29 @@
+### 🧩 Java / Tomcat ###
+*.class
+*.war
+*.log
+*.tmp
+*.bak
+*.swp
+
+### 🏗️ Build / IDE ###
+/out/
+/build/
+/dist/
+/target/
+/nbproject/private/
+/.nb-gradle/
+/.idea/
+/*.iml
+/.classpath
+/.project
+/.settings/
+.vscode/
+
+### 💽 Sistema / OS ###
+.DS_Store
+Thumbs.db
+
+### 🖼️ Mantener capturas de documentación ###
+!/screenshots/
+/build/
